@@ -1,3 +1,4 @@
+[![Watch the Architecture Walkthrough on Loom](https://img.shields.io/badge/Watch%20Walkthrough-Loom-2496ED?style=for-the-badge&logo=loom&logoColor=white)](https://www.loom.com/share/c7eca987471a41da9490fce902a2babf)
 # Lab 02 — Building a Secure 2-Tier Web Application
  
 **Azure Virtual Network · Subnet Segmentation · Network Security Groups · IaaS · Linux VMs · SSH**
